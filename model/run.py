@@ -7,6 +7,9 @@ from minbpe.basic import BasicTokenizer
 
 os.environ["CUDA_LAUNCH_BLOCKING"] = "1"
 
+tokenizer = BasicTokenizer()
+tokenizer.load(os.environ.get("TOKENIZER_PATH", "tokenizer.model"))
+
 #here you can load the tokenizer as specified in the repository
 @dataclass
 class Config:
